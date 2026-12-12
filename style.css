@@ -419,7 +419,7 @@ body {
 .bigday-cards {
   display: flex;
   gap: 32px;
-  max-width: 1140px;
+  max-width: 900px;
   margin: 0 auto;
   flex-wrap: wrap;
   justify-content: center;
@@ -429,7 +429,7 @@ body {
   background: var(--card-bg);
   border-radius: 20px;
   padding: 40px 36px;
-  flex: 1 1 300px;
+  flex: 1 1 360px;
   text-align: left;
   box-shadow: var(--shadow);
   border: 1px solid rgba(212,168,71,0.15);
